@@ -9,12 +9,12 @@ type LightConfig struct {
     StateTopic             string     ` + "`json:\"state_topic,omitempty\"`" + `
     BrightnessStateTopic   string     ` + "`json:\"brightness_state_topic,omitempty\"`" + `
     BrightnessCommandTopic string     ` + "`json:\"brightness_command_topic,omitempty\"`" + `
-    ColorTempStateTopic    string     ` + "`json:\"color_temp_state_topicomitempty\"`" + `
-    ColorTempCommandTopic  string     ` + "`json:\"color_temp_command_topicomitempty\"`" + `
+    ColorTempStateTopic    string     ` + "`json:\"color_temp_state_topic,omitempty\"`" + `
+    ColorTempCommandTopic  string     ` + "`json:\"color_temp_command_topic,omitempty\"`" + `
     RGBStateTopic          string     ` + "`json:\"rgb_state_topic,omitempty\"`" + `
-    RGBCommandTopic        string     ` + "`json:\"rgb_command_topicomitempty\"`" + `
+    RGBCommandTopic        string     ` + "`json:\"rgb_command_topic,omitempty\"`" + `
     AvailabilityTopic      string     ` + "`json:\"availability_topic,omitempty\"`" + `
     PayloadAvailable       string     ` + "`json:\"payload_available,omitempty\"`" + `
-    PayloadNotAvailable    string     ` + "`json:\"payload_not_availableomitempty\"`" + `
+    PayloadNotAvailable    string     ` + "`json:\"payload_not_available,omitempty\"`" + `
     Device                 BaseDevice ` + "`json:\"device\"`" + `
 }

@@ -7,10 +7,10 @@ type ValveConfig struct {
     UniqueID            string     ` + "`json:\"unique_id\"`" + `
     CommandTopic        string     ` + "`json:\"command_topic\"`" + `
     StateTopic          string     ` + "`json:\"state_topic,omitempty\"`" + `
-    PositionTopic       string     ` + "`json:\"position_topicomitempty\"`" + `
-    SetPositionTopic    string     ` + "`json:\"set_position_topicomitempty\"`" + `
-    AvailabilityTopic   string     ` + "`json:\"availability_topicomitempty\"`" + `
-    PayloadAvailable    string     ` + "`json:\"payload_availableomitempty\"`" + `
-    PayloadNotAvailable string     ` + "`json:\"payload_not_availableomitempty\"`" + `
+    PositionTopic       string     ` + "`json:\"position_topic,omitempty\"`" + `
+    SetPositionTopic    string     ` + "`json:\"set_position_topic,omitempty\"`" + `
+    AvailabilityTopic   string     ` + "`json:\"availability_topic,omitempty\"`" + `
+    PayloadAvailable    string     ` + "`json:\"payload_available,omitempty\"`" + `
+    PayloadNotAvailable string     ` + "`json:\"payload_not_available,omitempty\"`" + `
     Device              BaseDevice ` + "`json:\"device\"`" + `
 }
