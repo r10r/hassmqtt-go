@@ -1,4 +1,3 @@
-// File: device/select.go
 package device
 
 import (

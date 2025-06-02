@@ -1,4 +1,3 @@
-// File: device/valve.go
 package device
 
 import (

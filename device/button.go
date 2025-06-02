@@ -1,4 +1,3 @@
-// File: device/button.go
 package device
 
 import (

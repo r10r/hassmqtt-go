@@ -1,4 +1,3 @@
-// File: device/device_tracker.go
 package device
 
 import (

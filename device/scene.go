@@ -1,4 +1,3 @@
-// File: device/scene.go
 package device
 
 import (

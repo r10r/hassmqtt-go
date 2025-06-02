@@ -1,4 +1,3 @@
-// File: device/tag_scanner.go
 package device
 
 import (

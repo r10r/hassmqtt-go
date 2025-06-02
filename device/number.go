@@ -1,4 +1,3 @@
-// File: device/number.go
 package device
 
 import (

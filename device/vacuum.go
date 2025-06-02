@@ -1,4 +1,3 @@
-// File: device/vacuum.go
 package device
 
 import (

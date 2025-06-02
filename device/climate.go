@@ -1,4 +1,3 @@
-// File: device/climate.go
 package device
 
 import (

@@ -1,4 +1,3 @@
-// File: device/alarm_control_panel.go
 package device
 
 import (

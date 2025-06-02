@@ -1,4 +1,3 @@
-// File: hassmqtt.go
 package hassmqtt
 
 import (
@@ -33,8 +32,8 @@ func (cfg *Config) Register(p Publisher) error {
 
 // BaseDevice holds common device information for discovery payloads.
 type BaseDevice struct {
-    Identifiers  []string ` + "`json:"identifiers"`" + `
-    Manufacturer string   ` + "`json:"manufacturer,omitempty"`" + `
-    Model        string   ` + "`json:"model,omitempty"`" + `
-    Name         string   ` + "`json:"name,omitempty"`" + `
+    Identifiers  []string `json:"identifiers"`
+    Manufacturer string   `json:"manufacturer,omitempty"`
+    Model        string   `json:"model,omitempty"`
+    Name         string   `json:"name,omitempty"`
 }

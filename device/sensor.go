@@ -1,4 +1,3 @@
-// File: device/sensor.go
 package device
 
 import (

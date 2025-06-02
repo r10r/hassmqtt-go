@@ -1,4 +1,3 @@
-// File: device/camera.go
 package device
 
 import (

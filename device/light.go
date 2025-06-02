@@ -1,4 +1,3 @@
-// File: device/light.go
 package device
 
 import (

@@ -1,4 +1,3 @@
-// File: device/water_heater.go
 package device
 
 import (

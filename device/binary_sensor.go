@@ -1,4 +1,3 @@
-// File: device/binary_sensor.go
 package device
 
 import (

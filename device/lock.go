@@ -1,4 +1,3 @@
-// File: device/lock.go
 package device
 
 import (

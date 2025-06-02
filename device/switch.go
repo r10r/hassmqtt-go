@@ -1,4 +1,3 @@
-// File: device/switch.go
 package device
 
 import (

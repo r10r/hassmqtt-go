@@ -1,4 +1,3 @@
-// File: device/fan.go
 package device
 
 import (

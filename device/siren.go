@@ -1,4 +1,3 @@
-// File: device/siren.go
 package device
 
 import (

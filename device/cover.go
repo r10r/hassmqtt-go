@@ -1,4 +1,3 @@
-// File: device/cover.go
 package device
 
 import (
