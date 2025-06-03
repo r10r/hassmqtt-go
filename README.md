@@ -6,6 +6,7 @@
 
 - Unified `Client.Publish(Device)` method to publish any device config
 - Logs the device type and topic path during publish
+- Shared fields (Name, UniqueID, AvailabilityTopic, PayloadAvailable, PayloadNotAvailable and Device info) moved to `device.BaseDevice`.
 - Predefined device configs in the `device` package:
   - Alarm Control Panel
   - Binary Sensor
