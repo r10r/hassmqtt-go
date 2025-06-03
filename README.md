@@ -14,7 +14,12 @@
   - Camera
   - Cover
   - Device Tracker
+  - Device Trigger
+  - Event
   - Fan
+  - Humidifier
+  - Image
+  - Lawn Mower
   - Climate/HVAC
   - Light
   - Lock
@@ -24,6 +29,8 @@
   - Sensor
   - Siren
   - Switch
+  - Text
+  - Update
   - Vacuum
   - Valve
   - Water Heater
